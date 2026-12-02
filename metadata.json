@@ -1,0 +1,6 @@
+{
+  "name": "MailMate AI",
+  "description": "AI-powered Gmail inbox assistant with Gemini summarization, smart replies, priority detection, and secure message composition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
